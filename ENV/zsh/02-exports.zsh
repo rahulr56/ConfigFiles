@@ -31,6 +31,11 @@ export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 export CLICOLOR=1
 
+#--- pi agent clipboard ----------------------------------------
+# Headless box: tmux panes have no X11/SSH markers, so force pi to emit
+# OSC 52 — the client terminal writes it to the local clipboard.
+export PI_CLIPBOARD_OSC52=1
+
 #--- less -----------------------------------------------------
 export LESS='-RXF'
 export LESSHISTFILE=-

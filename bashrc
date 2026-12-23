@@ -70,7 +70,6 @@ export LESS_TERMCAP_us=$'\E[01;32m'
 
 # Grep color options
 export GREP_OPTIONS='--color=auto' 
-export GREP_COLOR='1;32'
 
 
 #######################################################
